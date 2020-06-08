@@ -4,12 +4,12 @@ This wiki covers the design of a simple, low-cost software defined radio (SDR) r
 
 ## Wiki Directory:
 
-* [Theory and Introduction](https://github.com/froeca/Software-Defined-Radio/wiki/Theory-and-Project-Introduction): A brief overview of the relevant theory behind radio reciever design.
-* [Hardware Design](https://github.com/froeca/Software-Defined-Radio/wiki/Hardware-Design): Design objectives and notes. Design schematics can be found in **XXXX.**
-* [Simulation Results](https://github.com/froeca/Software-Defined-Radio/wiki/Simulation-Results): Notes and photos of circuit simulation. Full simulation files can be found in **XXXX.**
-* [PCB Board Design](https://github.com/froeca/Software-Defined-Radio/wiki/PCB-Board-Design): PCB files and gerbers can be accessed **XXXX.**
-* [Construction and Testing](https://github.com/froeca/Software-Defined-Radio/wiki/Construction-and-Testing): Notes on board construction and circuit testing. Full circuit bring up plan is located **XXXX.**
-* [Issues](https://github.com/froeca/Software-Defined-Radio/wiki/Issues): Some of the issues in our design and construction. Monitor the [issues](https://github.com/froeca/Software-Defined-Radio/issues) tab for updates.
-* [Results](https://github.com/froeca/Software-Defined-Radio/wiki/Results): A brief listing of the final results and future work to do on my SDR reciever.
+* [Theory and Introduction](https://github.com/froeca/Software-Defined-Radio/wiki/1.-Theory-and-Project-Introduction): A brief overview of the relevant theory behind radio reciever design.
+* [Hardware Design](https://github.com/froeca/Software-Defined-Radio/wiki/2.-Hardware-Design): Design objectives and notes. Design schematics can be found in **XXXX.**
+* [Simulation Results](https://github.com/froeca/Software-Defined-Radio/wiki/3.-Simulation-Results): Notes and photos of circuit simulation. Full simulation files can be found in **XXXX.**
+* [PCB Board Design](https://github.com/froeca/Software-Defined-Radio/wiki/4.-PCB-Board-Design): PCB files and gerbers can be accessed **XXXX.**
+* [Construction and Testing](https://github.com/froeca/Software-Defined-Radio/wiki/5.-Construction-and-Testing): Notes on board construction and circuit testing. Full circuit bring up plan is located **XXXX.**
+* [Issues](https://github.com/froeca/Software-Defined-Radio/wiki/6.-Issues): Some of the issues in our design and construction. Monitor the [issues](https://github.com/froeca/Software-Defined-Radio/issues) tab for updates.
+* [Results](https://github.com/froeca/Software-Defined-Radio/wiki/7.-Results): A brief listing of the final results and future work to do on my SDR reciever.
 
 Thanks so much for taking a look at my SDR reciever project! If you have any questions feel free to get in touch with me.
