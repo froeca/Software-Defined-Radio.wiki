@@ -119,7 +119,7 @@ Below is our Tayloe mixer design. It consists of the SN74CBT3253, 1:4 FET multip
 
 To differentially sum the signals sampled from the Tayloe mixer we chose to use an instrumentation amplifier. This was done for four reasons: 
 1.	**Eliminate gain variance:** During our simulations with a normal op-amp we noticed that the gain deviated from what we had designed it for. The issue we faced was that the gain of the circuit was affected negatively by the input impedance seen through the Tayloe mixer. In addition, potential resistor mismatches could throw off our gain To avoid these issues, we chose to use an instrumentation amplifier in which the gain is set via _one_ external resistor.
-2.      **Lower noise:** Since we were aiming to sum a small differential voltage through our instrumentation amplifiers, we wanted to make sure that as little noise was introduced as possible. Instrumentation amplifiers typically offer lower noise than standard operational amplifiers.
+2. **Lower noise:** Since we were aiming to sum a small differential voltage through our instrumentation amplifiers, we wanted to make sure that as little noise was introduced as possible. Instrumentation amplifiers typically offer lower noise than standard operational amplifiers.
 3.	**Reduce common-mode gain:** Instrumentation amps also provide very high common mode rejection ratio much greater than a normal operational amplifier. It was very important to us that the common-mode gain be reduced so that our output I and Q signals did not saturate and were the same in amplitude. 
 4.	**Have more control over the gain:**  Since the gain resistor is internal, we were able to simply add jumpers in parallel with our gain resistor, allowing the ability to increase/reduce the gain relatively easily. 
 
@@ -128,6 +128,13 @@ After much research, we settled on the INA821ID amplifiers. They suit the needs 
 -	Low noise:&ensp;&ensp;&ensp;&ensp;      7 nV/√Hz
 -	Single supply:&ensp; 	4.5 V to 36 V
 -	High CMMR:&ensp;&ensp; 	CMMR > 92 dB
+
+The price ($5.15) was considerably less than other low-noise instrumentation amplifiers available on Digi-Key. A downside of the INA821IDs was the fact that they were surface mount parts. 
+
+Below is the schematic for our instrumentation amplifiers:
+
+**(Insert image)**
+
 
 [Back to Table of Contents](#TOC)
 
