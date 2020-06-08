@@ -5,5 +5,5 @@ This wiki covers the design of a simple, low-cost software defined radio (SDR) r
 ## Wiki Directory:
 
 * [Theory and Introduction](https://github.com/froeca/Software-Defined-Radio/wiki/Theory-and-Project-Introduction): A brief overview of the relevant theory behind radio reciever design.
-* [Hardware Design](https://github.com/froeca/Software-Defined-Radio/wiki/Hardware-Design)
+* [Hardware Design](https://github.com/froeca/Software-Defined-Radio/wiki/Hardware-Design): Design objectives and notes.
 * 
