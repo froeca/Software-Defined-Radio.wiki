@@ -11,7 +11,7 @@ Most of the discussion following will focus on the hardware design, construction
 * [Simulation Results](https://github.com/froeca/Software-Defined-Radio/wiki/3.-Simulation-Results): Notes and photos of circuit simulation. Full simulation files can be found [here.](https://github.com/froeca/Software-Defined-Radio/tree/master/LTSPICE_Simulations)
 * [PCB Board Design](https://github.com/froeca/Software-Defined-Radio/wiki/4.-PCB-Board-Design): PCB files and gerbers can be accessed [here.](https://github.com/froeca/Software-Defined-Radio/tree/master/SDR_Reciever_Project_Files)
 * [Construction and Testing](https://github.com/froeca/Software-Defined-Radio/wiki/5.-Construction-and-Testing): Notes on board construction and circuit testing. Full circuit bring up plan is located [here.](https://github.com/froeca/Software-Defined-Radio/blob/master/Milestone_Submissions/Board%20Construction%20and%20Testing%20Plan.pdf)
-* [Part Lists/Data Sheets](https://github.com/froeca/Software-Defined-Radio/wiki/6.-Part-Lists-and-Data-Sheets): Complete table of parts and data sheets used in project.
+* [Part List/Data Sheets](https://github.com/froeca/Software-Defined-Radio/wiki/6.-Part-Lists-and-Data-Sheets): Complete table of parts and data sheets used in project.
 * [Results](https://github.com/froeca/Software-Defined-Radio/wiki/7.-Results): A brief listing of the final results and future work to do on my SDR reciever.
 
 Thanks so much for taking a look at my SDR reciever project! If you have any questions feel free to get in touch with me.
